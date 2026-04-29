@@ -1,1 +1,1 @@
-# SDMA-BSMBet
+# SDMA-BSMNet
